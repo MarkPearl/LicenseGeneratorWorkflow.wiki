@@ -1,5 +1,3 @@
-### First Steps ###
-
 #### Create Settings File ####
 
 You can create an example Settings file by running the IniSettingsTests.GenerateIniSettingsFile test. This will create a settings file with dummy values at the location you specify for the file. Settings files are in the ini file format.
