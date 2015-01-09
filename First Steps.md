@@ -18,10 +18,10 @@ Under appSettings tag ensure the SettingsFileLocation element exists and is set 
   </appSettings>
 ~~~
 
-#### Email Template File Locations ####
+#### Set Email Template File Locations ####
 
 A email is sent to the user and to the administrator when a payment is received. Make sure you specify a valid location for the various email template files.
 
-#### CryptoLicense File Location ####
+#### Set CryptoLicense File Location ####
 
 For generating serials, each product needs a Crypto Licensing File. Make sure the location of this file is specified correctly in the settings file.
